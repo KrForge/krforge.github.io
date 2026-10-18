@@ -4,15 +4,15 @@
     position: absolute;
     margin-top: var(--topbar-height);
     width: 100%;
-    height: inherit;
+    height: calc(100% - var(--topbar-height));
     z-index: -1;
 }
 
 .AnimationRow {
     display: flex;
     width: 100%;
-    height: calc(39% - 3px);
-    margin: 5px 0px 8px 0px;
+    height: calc(50% - 7.5px);
+    margin: 5px 0px 5px 0px;
 }
 
 .AnimationBox {

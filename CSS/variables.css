@@ -6,5 +6,14 @@
     --banner-height : calc(200px + var(--topbar-height));
 
     --topbar-height: 42px;
+    --topbar-button-width: 110px;
+    
     --topbar-color : linear-gradient(#7a7580aa 0%, #403544aa 50%, #302935aa 50%, #302935aa 70%, #4b4252aa 100%);
+}
+
+@media only screen and (max-width: 1100px) {
+    :root {
+        --topbar-height: 64px;
+        --topbar-button-width: 125px;
+    }
 }
