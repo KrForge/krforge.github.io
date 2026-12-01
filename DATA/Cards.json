@@ -35,6 +35,15 @@
         "desc" : "My GitHub is the easiest way you can report issues, as I publish my projects there. All open source, go take a look for yourself!",
         "parents" : ["contact"]
     },
+    "teamhuman" : {
+        "link" : "https://www.teamhuman.org/",
+        "external" : true,
+        "name" : "TeamHuman",
+        "banner" : "CSS/Resources/Banners/TeamHuman.png",
+        "img" : "CSS/Resources/Logos/TeamHuman.png",
+        "desc" : "Team Human is a pro-human movement aimed to limit the growth of AI. I highly reccomend checking them out and supporting them. #teamhuman!",
+        "parents" : ["shoutout"]
+    },
     "stabilzedkerbol" : {
         "link" : "misc.stabilizedKerbol.html",
         "external" : false,
